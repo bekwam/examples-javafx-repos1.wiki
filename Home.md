@@ -14,3 +14,6 @@ Both DAOs are file-based.  SettingsDAO is an Active Record with a property read 
 
 ![UML of Initial Old Scores Application](http://www.bekwam.com/images/Old%20Scores%20Class%20Model.png)
 
+Functionally, the code works, but there are a few things to work in the sequence of refactors.  At the top of the list is the excessive coupling.  The blue lines between the View and Controller components and the model components (DAOs) indicate a needed relationship.  The black lines are relationships that exist just for passing a DAO object from where it's created (MainViewController), through view objects (like ScoresDialog), the the destination Controllers.  A future refactor will eliminate these uneeded relationships.
+
+There is also a lot of duplicated code involved in the Dialog classes which all lazily initialize a Stage object with a Scene and FXML contents.
