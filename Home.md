@@ -12,5 +12,5 @@ This is a plain JavaFX app with no framework dependencies.  The following UML sh
 
 Both DAOs are file-based.  SettingsDAO is an Active Record with a property read from a config file ".oldscores". RecenteredDAO returns sets of scores from a pair of JSON files deployed with the application.
 
-![UML of Initial Old Scores Application](http://www.bekwam.com/images/Old%20Scores%20Application.png)
+![UML of Initial Old Scores Application](http://www.bekwam.com/images/Old%20Scores%20Class%20Model.png)
 
