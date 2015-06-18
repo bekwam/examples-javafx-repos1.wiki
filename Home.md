@@ -6,6 +6,11 @@ Old Scores is an application that compares standardized test scores from before 
 
 The difference between the three apps lies in the implementation.  OldScoresApplication, stored in the oldscores package, is a plain FXML application.  OldScoresApplication1 (oldscores1 package) uses Google Guice for some basic wiring.  OldScoresApplication2 (oldscores2 package) continues with Google Guice and is a refactor of the data layer.
 
+## OldScores App 
 
+This is a plain JavaFX app with no framework dependencies.  The following UML shows a MainViewController being created by a Stage "OldScoresApplication".  There are several Dialogs that can be launched from MainViewController.  Each of these Dialogs are implemented as Stage / Scene pairs and make use of an FXML file and Controller.  The Controller, if needed, will use DAOs to provide data access.
 
+Both DAOs are file-based.  SettingsDAO is an Active Record with a property read from a config file ".oldscores". RecenteredDAO returns sets of scores from a pair of JSON files deployed with the application.
+
+![UML of Initial Old Scores Application](http://www.bekwam.com/images/Old%20Scores%20Application.png)
 
