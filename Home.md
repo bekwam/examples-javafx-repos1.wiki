@@ -8,6 +8,8 @@ But as a project grows larger, the component model becomes more important.  You 
 
 examples-javafx-dynamic addresses the latter need by allowing you to dynamically construct your application at deployment time.  Rather than having the program refer explicitly to the different software components, a runtime scheme will seek out components, loading them if they are available.  This works for code packaged together in a single JAR or for code spread among different JARs.
 
+See [Dynamic Modules](http://bekwam.blogspot.com/2015/02/dynamic-fx-application-modules-part-1.html) for a more detailed description with screenshots and diagrams.
+
 ## Code Structure
 
 examples-javafx-dynamic consists of the following Maven projects
